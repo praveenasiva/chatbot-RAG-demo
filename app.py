@@ -10,9 +10,3 @@ def is_balanced(s):
                 return False
             stack.pop()
     
-    return not stack
-
-print(is_balanced("(){}[]"))  # Trueprint(is_balanced("([{}])"))  # True
-print(is_balanced("(]"))  # False
-print(is_balanced("((()))"))  # True
-print(is_balanced("({)}"))  # False
